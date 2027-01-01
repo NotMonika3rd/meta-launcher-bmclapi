@@ -1,4 +1,18 @@
 {
+    "conflicts": [
+        {
+            "uid": "net.neoforged"
+        },
+        {
+            "uid": "net.minecraftforge"
+        },
+        {
+            "uid": "net.fabricmc.fabric-loader"
+        },
+        {
+            "uid": "com.mumfrey.liteloader"
+        }
+    ],
     "formatVersion": 1,
     "libraries": [
         {
@@ -47,7 +61,7 @@
             "uid": "net.fabricmc.intermediary"
         }
     ],
-    "type": "release",
+    "type": "beta",
     "uid": "org.quiltmc.quilt-loader",
     "version": "0.28.1-beta.2"
 }

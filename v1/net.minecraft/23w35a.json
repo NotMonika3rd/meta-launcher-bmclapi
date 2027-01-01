@@ -1,4 +1,8 @@
 {
+    "+jvmArgs": [
+        "-XX:+UnlockDiagnosticVMOptions",
+        "-XX:-UseBASE64Intrinsics"
+    ],
     "+traits": [
         "XR:Initial",
         "FirstThreadOnMacOS",
@@ -7,10 +11,10 @@
     ],
     "assetIndex": {
         "id": "7",
-        "sha1": "50699b760a1aa4ee9d727d2b6455ac7f1c129f22",
-        "size": 414927,
-        "totalSize": 639892390,
-        "url": "https://piston-meta.mojang.com/v1/packages/50699b760a1aa4ee9d727d2b6455ac7f1c129f22/7.json"
+        "sha1": "20bb06a94a541303365e877e366ee42fd0cec61e",
+        "size": 415721,
+        "totalSize": 655239753,
+        "url": "https://piston-meta.mojang.com/v1/packages/20bb06a94a541303365e877e366ee42fd0cec61e/7.json"
     },
     "compatibleJavaMajors": [
         17

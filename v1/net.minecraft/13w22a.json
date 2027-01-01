@@ -1,6 +1,9 @@
 {
     "+traits": [
-        "legacyServices"
+        "legacyServices",
+        "legacyLaunch",
+        "noapplet",
+        "texturepacks"
     ],
     "assetIndex": {
         "id": "pre-1.6",
