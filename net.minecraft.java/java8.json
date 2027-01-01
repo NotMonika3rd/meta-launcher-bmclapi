@@ -63,20 +63,20 @@
         },
         {
             "checksum": {
-                "hash": "5f805656659cf9a4b65b23006f2a7e3f68d898663721412408808dd92a6f4eb2",
+                "hash": "a9d4acb2432438f1c1982e102d057a327b5b6e6e8f60d4274b79683ea63530cb",
                 "type": "sha256"
             },
             "downloadType": "archive",
             "name": "jre-legacy",
             "packageType": "jre",
-            "releaseTime": "2026-11-05T15:52:19+00:00",
+            "releaseTime": "2026-11-13T16:15:29+00:00",
             "runtimeOS": "mac-os-arm64",
-            "url": "https://cdn.azul.com/zulu/bin/zulu8.98.0.111-ca-jre8.0.512-macosx_aarch64.zip",
+            "url": "https://cdn.azul.com/zulu/bin/zulu8.98.0.201-ca-jre8.0.514-macosx_aarch64.zip",
             "vendor": "azul",
             "version": {
                 "major": 8,
                 "minor": 0,
-                "security": 512
+                "security": 514
             }
         },
         {
@@ -121,40 +121,40 @@
         },
         {
             "checksum": {
-                "hash": "8ca828acbe5f5b021e14a7ee67c6af36bd0ac50681f1ccdd62352afab947e9cb",
+                "hash": "c682a2f8c41ec0a68bbb3ecea261621066951898c7ec8eb3276b593d039d0288",
                 "type": "sha256"
             },
             "downloadType": "archive",
             "name": "jre-legacy",
             "packageType": "jre",
-            "releaseTime": "2026-08-25T08:14:42+00:00",
+            "releaseTime": "2026-11-19T20:41:10+00:00",
             "runtimeOS": "linux-arm32",
-            "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u504-b01/OpenJDK8U-jre_arm_linux_hotspot_8u504b01.tar.gz",
+            "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_arm_linux_hotspot_8u514b01.tar.gz",
             "vendor": "eclipse",
             "version": {
                 "build": 1,
                 "major": 8,
                 "minor": 0,
-                "security": 504
+                "security": 514
             }
         },
         {
             "checksum": {
-                "hash": "9b45f49bc6e54cf9170aebe0ee45f48a833222325cb3b2d6d21220eee4c5207b",
+                "hash": "5669548cd06075421e2c1f8c9e9430f4f5c25179f1a72ed3bb25358f8070ad74",
                 "type": "sha256"
             },
             "downloadType": "archive",
             "name": "jre-legacy",
             "packageType": "jre",
-            "releaseTime": "2026-11-04T12:45:11+00:00",
+            "releaseTime": "2026-11-19T20:41:10+00:00",
             "runtimeOS": "linux-arm64",
-            "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u512-b09/OpenJDK8U-jre_aarch64_linux_hotspot_8u512b09.tar.gz",
+            "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_aarch64_linux_hotspot_8u514b01.tar.gz",
             "vendor": "eclipse",
             "version": {
-                "build": 9,
+                "build": 1,
                 "major": 8,
                 "minor": 0,
-                "security": 512
+                "security": 514
             }
         }
     ],

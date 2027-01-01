@@ -6,7 +6,7 @@
         {
             "recommended": false,
             "releaseTime": "2026-09-21T10:22:53+00:00",
-            "sha256": "b3fb39de051ae47991951ad950e6b9c7cee00ceebfdba5b86ff0770351854343",
+            "sha256": "b0758320984b3d34453dfc7626227191dfdc4d83557ce399f132767cc79bd13b",
             "version": "java27"
         },
         {
@@ -18,7 +18,7 @@
         {
             "recommended": false,
             "releaseTime": "2025-09-17T11:42:50+00:00",
-            "sha256": "7063bdca37a9888cc5cf2f781622d13abc18f5c25099d6f6fec88cf3683e0bfe",
+            "sha256": "c1fa1f419e2568f8af07674e62f29f76d6c55636aa200c278eeb1aec6383352b",
             "version": "java25"
         },
         {
@@ -42,7 +42,7 @@
         {
             "recommended": false,
             "releaseTime": "2023-10-10T13:55:52+00:00",
-            "sha256": "cf96e987d66ee3f37ec309a2183aab6443662556141fc8a146f7fed70c7d3a08",
+            "sha256": "04939e9edbfd15f756326b87ef77cc26f68fd1449d88ac897385d9447ca88d07",
             "version": "java21"
         },
         {
@@ -66,19 +66,19 @@
         {
             "recommended": false,
             "releaseTime": "2021-10-27T13:36:51+00:00",
-            "sha256": "1e4fb3c7e5e47fb3514d74681264bf537069f0e0990808b5275a18f6217a29bd",
+            "sha256": "0ea1e13133c2384855f28b5cc6d670d3c58e5f8c1a1d79aaf45d3a550f3cebc4",
             "version": "java17"
         },
         {
             "recommended": false,
             "releaseTime": "2021-08-01T13:49:49+00:00",
-            "sha256": "bde7eb310c854a7cc860c9a76706850dbaccee849a05ebb9bc71e6dde42f3bb4",
+            "sha256": "ad46b93455d1a6489493766d31cf2a7ef020175a6416232e389e5fad1db69660",
             "version": "java11"
         },
         {
             "recommended": false,
             "releaseTime": "2021-07-29T19:22:38+00:00",
-            "sha256": "c46e10c9e0806510476b972f4fa9e9dd8acbc0d4fe4f062594501c6353dcd12e",
+            "sha256": "10d4d9c2943fbed48bcb60fa497fd75bca134cbdd81fab66057f17de9263f388",
             "version": "java8"
         }
     ]
